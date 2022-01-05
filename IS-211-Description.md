@@ -9,6 +9,7 @@ _"A procedure or set of rules used in the calculation and problem-solving; (in l
 
 Today the computer science and information systems literature are packed with different uses of the word "algorithm". Writers discuss consensus algorithms, cryptographic algorithms, machine-learning algorithms, learning algorithms sort and search algorithms etc. 
 
-Even if all the types of data are coded into system-dependent binary format (chunks of zeros and ones, represented as states in semiconductor material), there are many established higher-level abstractions, i.e. different data structures. 
+# Data structures and operations
+Even if all the types of data are coded into system-dependent binary format (chunks of zeros and ones, represented as states in semiconductor material), there are many established higher-level abstractions, i.e. different data structures. To use data structures in real computers, the class of operations to be done on the data has to be considered as well. For example, to sort a list of data, there is need to change the memory positions of data in the particular data structure. 
 
 Common data structures investigated in this course are List, Map, Set, Queue, Stack, Priority Queue, Graph. 
